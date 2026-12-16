@@ -1,0 +1,11 @@
+[package]
+name = "pi-helper"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "pi-helper"
+path = "src/main.rs"
+
+[dependencies]
+pi-core = { path = "../core" }

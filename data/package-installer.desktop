@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Instalador de paquetes
+Comment=Instala aplicaciones de los repositorios de Arch por categorías
+Exec=package-installer
+Icon=system-software-install
+Terminal=false
+Categories=System;PackageManager;Qt;KDE;
+Keywords=paquetes;instalar;pacman;aplicaciones;

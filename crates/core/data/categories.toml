@@ -1,0 +1,233 @@
+# Lista de categorías del instalador.
+# Cada paquete se escribe "nombre | descripción en español" (la descripción es
+# opcional: si falta se usa la del repositorio, que está en inglés).
+# (Las categorías no llevan iconos.) Los nombres van en minúsculas. Lo que no exista en tus repositorios no se muestra.
+#
+# Para personalizarla, copia este archivo a
+#   ~/.config/package-installer/categories.toml
+# (reemplaza a esta lista por completo).
+
+[[category]]
+id = "navegadores"
+name = "Navegadores"
+description = "Navegadores web de los repositorios oficiales."
+packages = [
+  "firefox | Navegador de Mozilla: rápido, completo y de código abierto",
+  "firefox-developer-edition | Firefox con herramientas y funciones para desarrolladores web",
+  "chromium | Versión de código abierto del motor de Chrome",
+  "vivaldi | Navegador muy personalizable basado en Chromium",
+  "falkon | Navegador ligero del proyecto KDE",
+  "epiphany | Navegador sencillo de GNOME (Web)",
+  "qutebrowser | Navegador controlado con el teclado, estilo vim",
+  "torbrowser-launcher | Instala y abre el Navegador Tor para navegar con más privacidad",
+  "lynx | Navegador de texto para la terminal",
+]
+
+[[category]]
+id = "virtualizacion"
+name = "Máquinas virtuales"
+description = "Virtualización y contenedores."
+packages = [
+  "qemu-desktop | Emulador y virtualizador QEMU con lo necesario para escritorio",
+  "virt-manager | Interfaz gráfica para crear y administrar máquinas virtuales (libvirt)",
+  "virt-viewer | Visor de pantalla para máquinas virtuales",
+  "gnome-boxes | Aplicación sencilla para probar sistemas en máquinas virtuales",
+  "virtualbox | VirtualBox de Oracle. Necesita módulos del kernel: con kernels que no sean 'linux' instala antes virtualbox-host-dkms",
+  "distrobox | Usa otras distribuciones Linux dentro de contenedores, integradas con tu sistema",
+  "docker | Contenedores para desarrollo y servidores",
+  "docker-compose | Define y levanta varios contenedores con un archivo",
+  "podman | Contenedores sin demonio, compatible con Docker",
+]
+
+[[category]]
+id = "arte"
+name = "Arte y gráficos"
+description = "Dibujo, pintura, fotografía y diseño."
+packages = [
+  "gimp | Editor de imágenes avanzado, alternativa libre a Photoshop",
+  "krita | Programa de pintura digital e ilustración",
+  "inkscape | Dibujo vectorial profesional (SVG)",
+  "blender | Modelado 3D, animación, render y edición de video",
+  "darktable | Revelado de fotos RAW y gestión de fotografías",
+  "rawtherapee | Revelador de fotos RAW",
+  "scribus | Maquetación de revistas, folletos y documentos para imprimir",
+  "mypaint | Pintura digital pensada para tabletas gráficas",
+  "kolourpaint | Programa de dibujo sencillo, tipo Paint, de KDE",
+  "drawing | Dibujo básico con interfaz simple",
+]
+
+[[category]]
+id = "modelado"
+name = "Diseño 3D y CAD"
+description = "Modelado paramétrico, impresión 3D y electrónica."
+packages = [
+  "freecad | Modelador 3D paramétrico para diseño de piezas",
+  "openscad | Modela objetos 3D escribiendo código",
+  "kicad | Diseño de circuitos electrónicos y placas",
+  "librecad | Dibujo técnico 2D (CAD)",
+  "godot | Motor para crear videojuegos 2D y 3D",
+]
+
+[[category]]
+id = "multimedia"
+name = "Música y video"
+description = "Reproductores y herramientas para ver y escuchar."
+packages = [
+  "vlc | Reproductor que abre casi cualquier formato de audio y video",
+  "mpv | Reproductor minimalista y potente",
+  "haruna | Reproductor de video moderno para KDE, basado en mpv",
+  "elisa | Reproductor de música sencillo de KDE",
+  "strawberry | Reproductor y organizador de colecciones de música grandes",
+  "audacious | Reproductor de audio ligero",
+  "handbrake | Convierte videos de un formato a otro",
+  "yt-dlp | Descarga video y audio de YouTube y otros sitios (terminal)",
+  "easyeffects | Ecualizador y efectos para el audio del sistema",
+]
+
+[[category]]
+id = "creacion"
+name = "Creación de audio y video"
+description = "Edición, grabación y producción."
+packages = [
+  "obs-studio | Graba y transmite pantalla y cámara en directo",
+  "kdenlive | Editor de video no lineal de KDE",
+  "shotcut | Editor de video multiplataforma",
+  "openshot | Editor de video fácil de usar",
+  "audacity | Grabación y edición de audio",
+  "ardour | Estación de trabajo de audio digital profesional",
+  "lmms | Produce música con sintetizadores y secuenciador",
+  "mixxx | Programa para DJs",
+]
+
+[[category]]
+id = "juegos"
+name = "Juegos"
+description = "Plataformas de juegos y compatibilidad con Windows."
+packages = [
+  "steam | Plataforma de juegos de Valve (necesita el repositorio multilib)",
+  "lutris | Organiza juegos de varias tiendas y emuladores",
+  "wine | Ejecuta programas de Windows en Linux",
+  "wine-staging | Wine con parches y funciones experimentales",
+  "winetricks | Instala componentes y bibliotecas extra para Wine",
+  "gamemode | Optimiza el sistema mientras juegas",
+  "gamescope | Micro-compositor de Valve para juegos (escalado, pantalla completa)",
+  "mangohud | Muestra FPS y uso del equipo sobre el juego",
+  "prismlauncher | Lanzador de Minecraft con varias instancias",
+  "retroarch | Emulador de consolas clásicas en una sola aplicación",
+  "dolphin-emu | Emulador de GameCube y Wii",
+  "pcsx2 | Emulador de PlayStation 2",
+  "supertuxkart | Juego de carreras de karts, libre",
+  "0ad | Juego de estrategia histórica en tiempo real, libre",
+]
+
+[[category]]
+id = "oficina"
+name = "Oficina"
+description = "Documentos, hojas de cálculo, notas y finanzas."
+packages = [
+  "libreoffice-fresh | Suite de oficina completa, versión con las últimas novedades",
+  "libreoffice-still | Suite de oficina completa, versión más estable",
+  "okular | Lector de PDF y otros documentos de KDE",
+  "calligra | Suite de oficina de KDE",
+  "xournalpp | Toma notas a mano y anota PDF",
+  "obsidian | Notas enlazadas en archivos Markdown",
+  "kmymoney | Finanzas personales",
+  "gnucash | Contabilidad personal y de pequeñas empresas",
+]
+
+[[category]]
+id = "internet"
+name = "Internet y comunicación"
+description = "Mensajería, correo, descargas y acceso remoto."
+packages = [
+  "telegram-desktop | Cliente oficial de Telegram",
+  "discord | Chat de voz y texto para comunidades",
+  "signal-desktop | Mensajería privada y cifrada",
+  "element-desktop | Cliente de Matrix, chat descentralizado",
+  "thunderbird | Cliente de correo de Mozilla",
+  "qbittorrent | Cliente BitTorrent",
+  "transmission-qt | Cliente BitTorrent ligero",
+  "filezilla | Cliente FTP y SFTP",
+  "remmina | Conexión a escritorios remotos (RDP, VNC, SSH)",
+  "kdeconnect | Conecta tu teléfono con el escritorio: notificaciones, archivos, portapapeles",
+]
+
+[[category]]
+id = "desarrollo"
+name = "Desarrollo"
+description = "Editores, lenguajes y herramientas para programar."
+packages = [
+  "git | Control de versiones",
+  "github-cli | GitHub desde la terminal",
+  "lazygit | Interfaz de terminal para Git",
+  "code | Visual Studio Code, versión de código abierto (Code - OSS)",
+  "kate | Editor de texto avanzado de KDE",
+  "kdevelop | Entorno de desarrollo (IDE) de KDE para C, C++ y más",
+  "neovim | Editor de texto modal, extensible",
+  "helix | Editor modal moderno con soporte de lenguajes integrado",
+  "rustup | Instala y administra versiones del lenguaje Rust",
+  "go | Lenguaje de programación Go",
+  "nodejs | Entorno de ejecución de JavaScript",
+  "npm | Gestor de paquetes de Node.js",
+  "python-pip | Instalador de paquetes de Python",
+  "cmake | Sistema de compilación multiplataforma",
+  "base-devel | Herramientas básicas de compilación (gcc, make, etc.)",
+  "meld | Compara archivos y carpetas",
+  "dbeaver | Cliente universal de bases de datos",
+]
+
+[[category]]
+id = "seguridad"
+name = "Seguridad y privacidad"
+description = "Contraseñas, cifrado, VPN y análisis de red."
+packages = [
+  "keepassxc | Gestor de contraseñas local y cifrado",
+  "bitwarden | Gestor de contraseñas con sincronización",
+  "veracrypt | Discos y archivos cifrados",
+  "kleopatra | Administra claves y certificados (GnuPG)",
+  "wireguard-tools | Herramientas para VPN con WireGuard",
+  "openvpn | Cliente y servidor VPN",
+  "ufw | Cortafuegos sencillo",
+  "wireshark-qt | Analiza el tráfico de la red",
+  "nmap | Escanea redes y puertos",
+]
+
+[[category]]
+id = "sistema"
+name = "Herramientas del sistema"
+description = "Monitoreo, discos, copias de seguridad y mantenimiento."
+packages = [
+  "htop | Monitor de procesos interactivo",
+  "btop | Monitor de recursos con gráficos, en la terminal",
+  "fastfetch | Muestra información del sistema en la terminal",
+  "gparted | Administra particiones de disco",
+  "partitionmanager | Administrador de particiones de KDE",
+  "filelight | Muestra qué ocupa espacio en tus discos",
+  "ncdu | Uso del disco en la terminal",
+  "snapper | Instantáneas del sistema (Btrfs)",
+  "timeshift | Copias de seguridad del sistema para restaurar",
+  "bleachbit | Limpia archivos temporales y cachés",
+  "smartmontools | Revisa el estado de salud de los discos",
+  "rsync | Sincroniza y copia archivos de forma eficiente",
+  "7zip | Compresor y descompresor 7z",
+  "unrar | Descomprime archivos RAR",
+  "ntfs-3g | Lee y escribe discos NTFS de Windows",
+  "exfatprogs | Herramientas para discos exFAT",
+]
+
+[[category]]
+id = "apariencia"
+name = "Fuentes y apariencia"
+description = "Tipografías, iconos y temas."
+packages = [
+  "ttf-jetbrains-mono | Fuente monoespaciada para programar",
+  "ttf-jetbrains-mono-nerd | JetBrains Mono con iconos Nerd Font",
+  "ttf-firacode-nerd | Fira Code con iconos Nerd Font",
+  "noto-fonts | Fuentes Noto: cubren casi todos los idiomas",
+  "noto-fonts-emoji | Emojis a color",
+  "ttf-liberation | Fuentes compatibles con Arial, Times y Courier",
+  "papirus-icon-theme | Tema de iconos Papirus",
+  "kvantum | Motor de temas para aplicaciones Qt",
+  "breeze-gtk | Tema Breeze para aplicaciones GTK",
+  "kde-gtk-config | Integra el tema de Plasma con aplicaciones GTK",
+]

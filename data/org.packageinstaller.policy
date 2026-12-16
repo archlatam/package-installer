@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1.0/policyconfig.dtd">
+<policyconfig>
+  <vendor>Instalador de paquetes</vendor>
+  <action id="org.packageinstaller.install">
+    <description>Install packages from the official repositories</description>
+    <description xml:lang="es">Instalar paquetes de los repositorios oficiales</description>
+    <message>Authentication is required to install packages</message>
+    <message xml:lang="es">Se necesita autenticación para instalar paquetes</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/package-installer/pi-helper</annotate>
+  </action>
+</policyconfig>

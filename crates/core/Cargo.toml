@@ -1,0 +1,11 @@
+[package]
+name = "pi-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+flate2 = "1"
+zstd = "0.14"
+tar = "0.4"
