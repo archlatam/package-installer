@@ -14,7 +14,7 @@ makedepends=('cargo' 'qt6-tools')
 optdepends=('pacman-contrib: detección exacta de actualizaciones (checkupdates)')
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP') # sustituir con `updpkgsums` al publicar el tag
+sha256sums=('d776a5bcf75dc9ad0eae8e93d9f0053ea5215e12cea6a7713ea4455e0b02a60c')
 
 prepare() {
   cd "$pkgname-$pkgver"

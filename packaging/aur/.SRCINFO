@@ -16,6 +16,6 @@ pkgbase = package-installer
 	optdepends = pacman-contrib: detección exacta de actualizaciones (checkupdates)
 	options = !lto
 	source = package-installer-0.1.0.tar.gz::https://github.com/archlatam/package-installer/archive/refs/tags/v0.1.0.tar.gz
-	sha256sums = SKIP
+	sha256sums = d776a5bcf75dc9ad0eae8e93d9f0053ea5215e12cea6a7713ea4455e0b02a60c
 
 pkgname = package-installer
